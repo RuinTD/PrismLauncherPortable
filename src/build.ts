@@ -59,7 +59,7 @@ export async function redownloadPrism(release: GHRelease) {
     },
     {
       dir: "PrismLauncherARM64",
-      file: /Windows-MinGW-arm64-Portable/,
+      file: /Windows-MSVC-arm64-Portable/,
     },
   ];
 
