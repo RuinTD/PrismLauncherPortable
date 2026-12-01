@@ -45,6 +45,7 @@ async function downloadPrism(dir: string, url: string) {
         await filePath.write(uint8);
       }
     }
+    await zipReader.close();
   });
 }
 
@@ -96,4 +97,5 @@ if (import.meta.main) {
 
   await buildLauncher();
   await buildInstaller();
+  process.exit();
 }

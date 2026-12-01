@@ -43,3 +43,4 @@ await pb.with(async () => {
 });
 
 await tempPath.ensureRemove({ recursive: true });
+process.exit();

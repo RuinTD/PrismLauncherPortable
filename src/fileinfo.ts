@@ -62,3 +62,4 @@ await tempDir.ensureRemove({ recursive: true });
 
 console.log(`[${downloadSize} download / ${installedSize} installed]
 (MD5: ${hash})`);
+process.exit();

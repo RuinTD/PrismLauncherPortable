@@ -72,3 +72,4 @@ log(
 log();
 
 log(chalk.green("Done!"));
+process.exit();
